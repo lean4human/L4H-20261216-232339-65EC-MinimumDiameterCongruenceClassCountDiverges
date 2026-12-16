@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232339-65EC-MinimumDiameterCongruenceClassCountDiverges",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8f2d626f61d1937821d4fb437d6a4c61b42f39d5a083afc7590d320b5276c7fb",
+      "source": {
+        "revision": "39708d552af22f1027f99af0540b848855870f4b",
+        "path": "README.md",
+        "sha256": "f3c00a4c67eb915b5f5531a13ed8782ea3eabd45e7a480ff47b5ed43444be817",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Page 268, section 3.2, first paragraph, the guess that the number of incongruent minimum-diameter point sets tends to infinity.",
+        "prior_credit": "Paul Erdős posed the divergence conjecture. T. F. Bloom’s Erdős Problems transcribes it as Problem 103. The Formal Conjectures authors formalized the divergence statement."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, let $h(n)$ count the congruence classes of admissible $n$-point sets that attain the least diameter among all admissible sets of that size. If there are infinitely many classes, set $h(n)=+\\infty$. Is it true that $h(n)\\to+\\infty$ as $n\\to\\infty$?\n\nEquivalently, for every nonnegative integer $k$, does there exist a positive integer $N$ such that for every $n\\ge N$ there are $k$ pairwise incongruent admissible $n$-point sets that all attain the minimum diameter?",
+          "title": "Divergence of the congruence-class count for minimum-diameter point sets in Erdős Problem 103",
+          "value": "The problem asks how many geometrically distinct ways a planar point set can attain the smallest possible diameter under a fixed separation constraint. Finite quotas give one formulation of divergence that applies whether individual counts are finite or infinite."
+        },
+        "zh": {
+          "statement": "对于每个正整数 $n$，在所有满足间距条件的 $n$ 点集中，取直径达到最小值的点集，并以 $h(n)$ 记这些点集的全等类数。若有无穷多个全等类，则令 $h(n)=+\\infty$。当 $n\\to\\infty$ 时，是否有 $h(n)\\to+\\infty$？\n\n等价地，对每个非负整数 $k$，是否都存在正整数 $N$，使得对每个 $n\\ge N$，都能找到 $k$ 个两两不全等的 $n$ 点集，每个点集都满足间距条件且直径都达到最小值？",
+          "title": "Erdős 第 103 题的最小直径点集全等类数发散猜想",
+          "value": "本题研究在固定最小间距的条件下，平面点集可以用多少种几何上不同的方式达到最小直径。逐一要求达到任意给定的有限数量，可以统一表述全等类数趋于无穷，涵盖各点数下类数有限或无限的情形。"
+        }
+      }
+    }
+  }
 }
